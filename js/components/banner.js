@@ -17,7 +17,7 @@ document.getElementById('banner').innerHTML=`
                                     8th International Workshop on Cloud Intelligence / AIOps (AIOps '27)
                                         </div>
                                         <div class="logo_link">
-                                        Planned for <a href="https://conf.researchr.org/home/fse-2027">FSE 2027</a>
+                                        Co-located with <a href="https://conf.researchr.org/home/fse-2027">FSE 2027</a>
                                         </div>
                                         <div class="logo_sub">
                                         Shenzhen, China · Workshop date to be announced
