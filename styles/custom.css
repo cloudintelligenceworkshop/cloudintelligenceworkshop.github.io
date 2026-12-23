@@ -242,3 +242,10 @@
 .workshop-cfp li {
   margin-bottom: .35rem;
 }
+.workshop-cfp pre {
+  background-color: #f4f4f4;
+  padding: 12px 16px;
+  border-radius: 5px;
+  overflow-x: auto;
+  margin-bottom: 1.25rem;
+}
