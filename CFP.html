@@ -150,13 +150,19 @@
 							<h3>Submission Instructions</h3>
 							<p>Submit original work that has not been published and is not under review elsewhere.
 							Submissions must be <strong>double blind</strong>, in PDF format, using the
-							<a href="https://www.acm.org/publications/proceedings-template">ACM two-column conference format</a>
-							(LaTeX: <code>acmart</code> with <code>sigconf, anonymous, nonacm</code>). Page limits include all content and references.</p>
+							<a href="https://www.acm.org/publications/proceedings-template">ACM two-column conference format</a>.
+							Page limits include all content and references.</p>
 							<ul>
 								<li><strong>Technical papers (up to 6 pages):</strong> New research results, research visions, or position papers.</li>
 								<li><strong>Extended abstracts (up to 5 pages):</strong> Preliminary results, work in progress, or positions intended to start a discussion.</li>
 								<li><strong>Project showcases (up to 2 pages):</strong> Innovative cloud intelligence projects. Open-source, open-data, and social-good projects are especially welcome. A recorded demonstration and project URL are encouraged.</li>
 							</ul>
+							<p>This <a href="templates/aiops27-template.zip" download>archive</a> contains a LaTeX class file that follows the prescribed submission format.
+							The <code>aiops27-template.tex</code> file in the archive has the correct defaults for AIOps 2027 submissions.
+							Specifically, the first two lines should be:</p>
+							<pre>\documentclass[sigconf, 10pt, anonymous, nonacm]{acmart}
+\settopmatter{printfolios=true, printccs=false, printacmref=false}</pre>
+							<p>Please do not modify the <code>acmart.cls</code> file or settings to try to sneak in additional space.</p>
 							<p>Submissions are managed through HotCRP. Submit your paper via the Cloud Intelligence / AIOps 2027 Submission Site:
 							<a href="https://aiops27.hotcrp.com/" target="_blank" rel="noopener noreferrer">https://aiops27.hotcrp.com/</a>.</p>
 
