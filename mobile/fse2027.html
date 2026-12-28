@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>FSE 2027 Workshop on Cloud Intelligence / AIOps (AIOps '27)</title>
+  <meta name="description" content="Call for Papers and Organizers for the 8th International Workshop on Cloud Intelligence / AIOps (AIOps '27), co-located with FSE 2027 in Shenzhen, China." />
+  <link rel="canonical" href="https://cloudintelligenceworkshop.org/mobile/fse2027.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="FSE 2027 Workshop on Cloud Intelligence / AIOps (AIOps '27)" />
+  <meta property="og:description" content="Call for Papers and Organizers for the 8th International Workshop on Cloud Intelligence / AIOps, co-located with FSE 2027 in Shenzhen, China." />
+  <meta property="og:url" content="https://cloudintelligenceworkshop.org/mobile/fse2027.html" />
+  <meta property="og:image" content="https://cloudintelligenceworkshop.org/images/media-kit/2027-shenzhen.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FSE 2027 Workshop on Cloud Intelligence / AIOps (AIOps '27)" />
+  <meta name="twitter:description" content="Call for Papers and Organizers for the 8th International Workshop on Cloud Intelligence / AIOps, co-located with FSE 2027 in Shenzhen, China." />
+  <meta name="twitter:image" content="https://cloudintelligenceworkshop.org/images/media-kit/2027-shenzhen.jpg" />
+  <link rel="icon" type="image/png" href="../images/logo.png" />
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z0YHFF58VZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Z0YHFF58VZ');
+  </script>
+  <style>
+    :root {
+      --navy-deep: #081728;
+      --navy: #0f3a6d;
+      --brand-indigo: #4867c0;
+      --brand-cyan: #329fec;
+      --link-blue: #1b5ea8;
+      --rule-blue: #9fc5ea;
+      --frame-blue: #cfe1f5;
+      --card-bg: #f4f8fd;
+      --code-bg: #eaf2fb;
+      --medallion-bg: #edf4fc;
+      --text-main: #243242;
+      --text-muted: #52657a;
+      --page-bg: #ffffff;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--page-bg);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.8;
+      letter-spacing: 0.25px;
+      overflow-x: hidden;
+    }
+
+    .wx-article {
+      max-width: 677px;
+      margin: 0 auto;
+      padding: 16px 16px 38px;
+    }
+
+    /* Shenzhen Hero Banner Card */
+    .hero-card {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: var(--navy-deep);
+      color: #ffffff;
+      margin-bottom: 14px;
+      box-shadow: 0 6px 20px rgba(8, 23, 40, 0.14);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 55%;
+      opacity: 0.52;
+    }
+
+    .hero-overlay {
+      position: relative;
+      z-index: 1;
+      padding: 20px 18px 18px;
+      background: linear-gradient(155deg, rgba(8, 23, 40, 0.86) 0%, rgba(15, 58, 109, 0.68) 60%, rgba(8, 23, 40, 0.88) 100%);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .hero-logo {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 auto;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #7dd3fc;
+      margin-bottom: 3px;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 10px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #dbeafe;
+    }
+
+    .hero-meta {
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #bfdbfe;
+    }
+
+    .hero-meta a {
+      color: #93c5fd;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 13px;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      text-decoration: none;
+      letter-spacing: 0.1px;
+    }
+
+    .hero-btn-primary {
+      background: linear-gradient(90deg, var(--brand-indigo), var(--brand-cyan));
+      color: #ffffff;
+    }
+
+    .hero-btn-secondary {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(191, 219, 254, 0.45);
+      color: #eff6ff;
+    }
+
+    .hero-accent {
+      position: relative;
+      z-index: 1;
+      height: 4px;
+      background: linear-gradient(90deg, var(--brand-cyan) 0%, var(--brand-indigo) 65%, var(--navy) 100%);
+    }
+
+    /* Quick-Jump Navigation Pills */
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin: 0 0 16px;
+      padding: 2px 0;
+    }
+
+    .quick-nav a {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background-color: var(--card-bg);
+      border: 1px solid var(--frame-blue);
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.35;
+      text-decoration: none;
+    }
+
+    .quick-nav a:hover,
+    .quick-nav a:focus {
+      background-color: var(--code-bg);
+      border-color: var(--brand-cyan);
+    }
+
+    /* Corner-Notched Intro Summary Frame */
+    .venue-frame {
+      margin: 8px 0 14px;
+      border: 3px solid var(--frame-blue);
+      padding: 2px;
+      background-color: var(--page-bg);
+    }
+
+    .venue-frame-inner {
+      background-color: var(--frame-blue);
+      padding: 1px;
+    }
+
+    .venue-notch {
+      padding: 0 8px;
+      line-height: 0;
+    }
+
+    .venue-notch-bar {
+      height: 8px;
+      background-color: var(--card-bg);
+    }
+
+    .venue-body {
+      background-color: var(--card-bg);
+      padding: 12px 18px;
+      font-size: 14.5px;
+      line-height: 1.75;
+      color: var(--text-main);
+    }
+
+    .venue-body p {
+      margin: 0 0 8px;
+    }
+
+    .venue-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .venue-body strong {
+      color: var(--navy);
+    }
+
+    /* Circular Medallion Major Divider (WeChat rhythm, Website Blue) */
+    .medallion-divider {
+      position: relative;
+      height: 84px;
+      margin: 22px 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      scroll-margin-top: 12px;
+    }
+
+    .medallion-circle {
+      position: absolute;
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background-color: var(--medallion-bg);
+      z-index: 0;
+    }
+
+    .medallion-title {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      margin: 0;
+      padding: 4px 0;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.4;
+      letter-spacing: 0.3px;
+      color: var(--navy);
+      border-top: 1px solid var(--rule-blue);
+      border-bottom: 1px solid var(--rule-blue);
+    }
+
+    /* Subsection Header with Woven Diamond-Knot SVG */
+    .subsection {
+      margin: 18px 0;
+      scroll-margin-top: 12px;
+    }
+
+    .sub-header {
+      display: flex;
+      align-items: flex-end;
+      gap: 6px;
+      margin-bottom: 10px;
+      color: var(--brand-indigo);
+    }
+
+    .knot-icon {
+      flex: 0 0 auto;
+      display: block;
+      margin-bottom: -2px;
+      color: var(--brand-cyan);
+    }
+
+    .sub-title {
+      flex: 1 1 auto;
+      min-width: 0;
+      margin: 0;
+      padding: 0 0 3px 4px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--navy);
+      border-bottom: 1.5px solid var(--rule-blue);
+    }
+
+    /* Double-Framed Ice-Blue Content Card */
+    .card-outer {
+      background-color: var(--card-bg);
+      padding: 8px;
+      border-radius: 4px;
+    }
+
+    .card-inner {
+      border: 1px solid var(--frame-blue);
+      background-color: #ffffff;
+      border-radius: 2px;
+      padding: 18px 20px;
+      font-size: 15px;
+      line-height: 1.8;
+      color: var(--text-main);
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+
+    .card-inner p {
+      margin: 0 0 12px;
+    }
+
+    .card-inner p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card-inner a,
+    .venue-body a,
+    .mobile-footer a {
+      color: var(--link-blue);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+
+    .card-inner strong {
+      font-weight: 700;
+      color: var(--navy-deep);
+    }
+
+    .card-inner em {
+      font-style: italic;
+    }
+
+    /* Bullet lists */
+    .wx-list {
+      list-style: none;
+      margin: 0 0 12px;
+      padding: 0;
+    }
+
+    .wx-list:last-child {
+      margin-bottom: 0;
+    }
+
+    .wx-list li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 6px;
+    }
+
+    .wx-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .wx-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 700;
+      color: var(--brand-cyan);
+    }
+
+    .wx-dates li:first-child {
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .wx-tracks li {
+      margin-bottom: 10px;
+    }
+
+    /* Organizer lists */
+    .org-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .org-list li {
+      margin-bottom: 5px;
+    }
+
+    .org-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .org-list em {
+      margin-left: 5px;
+      color: var(--text-muted);
+    }
+
+    /* Inline code and LaTeX preamble block */
+    .card-inner code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace;
+      font-size: 13px;
+      background-color: var(--code-bg);
+      color: var(--navy);
+      padding: 1px 5px;
+      border-radius: 3px;
+      letter-spacing: 0;
+    }
+
+    .card-inner pre {
+      margin: 10px 0 14px;
+      padding: 12px 14px;
+      background-color: var(--code-bg);
+      border: 1px solid var(--frame-blue);
+      border-left: 3px solid var(--brand-cyan);
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace;
+      font-size: 12.5px;
+      line-height: 1.55;
+      letter-spacing: 0;
+      color: var(--navy-deep);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      white-space: pre;
+    }
+
+    /* Closing Ornamental Divider */
+    .closing-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 28px 0 16px;
+    }
+
+    .closing-lines {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .closing-lines span {
+      display: block;
+      height: 1px;
+      background-color: var(--rule-blue);
+    }
+
+    .closing-ring {
+      flex: 0 0 auto;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      border: 2px solid var(--rule-blue);
+      background-color: var(--card-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--brand-cyan);
+    }
+
+    .mobile-footer {
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.95;
+      color: var(--text-muted);
+    }
+
+    .mobile-footer .sep {
+      margin: 0 6px;
+      color: var(--rule-blue);
+    }
+
+    @media (max-width: 440px) {
+      .wx-article {
+        padding: 12px 12px 30px;
+      }
+
+      .hero-overlay {
+        padding: 16px 14px 15px;
+      }
+
+      .hero-logo {
+        width: 42px;
+        height: 42px;
+      }
+
+      .hero-title {
+        font-size: 17px;
+      }
+
+      .quick-nav {
+        gap: 6px;
+      }
+
+      .quick-nav a {
+        padding: 4px 10px;
+        font-size: 12.5px;
+      }
+
+      .venue-body {
+        padding: 10px 14px;
+        font-size: 14px;
+      }
+
+      .card-outer {
+        padding: 6px;
+      }
+
+      .card-inner {
+        padding: 15px 14px;
+        font-size: 14.5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wx-article">
+
+    <!-- Shenzhen Hero Banner -->
+    <header class="hero-card">
+      <img class="hero-bg" src="../images/media-kit/2027-shenzhen.jpg" alt="" />
+      <div class="hero-overlay">
+        <div class="hero-top">
+          <img class="hero-logo" src="../images/logo.png" alt="Cloud Intelligence / AIOps logo" />
+          <div>
+            <div class="hero-kicker">FSE 2027 Workshop · Call for Papers</div>
+            <h1 class="hero-title">8th International Workshop on Cloud Intelligence / AIOps (AIOps ’27)</h1>
+          </div>
+        </div>
+        <p class="hero-subtitle">AI/ML for Efficient and Manageable Cloud Services</p>
+        <div class="hero-meta">
+          Co-located with <a href="https://conf.researchr.org/home/fse-2027" target="_blank" rel="noopener noreferrer">FSE 2027</a> · Shenzhen, China · July 12–16, 2027
+        </div>
+        <div class="hero-actions">
+          <a class="hero-btn hero-btn-primary" href="https://aiops27.hotcrp.com/" target="_blank" rel="noopener noreferrer">Submit via HotCRP</a>
+          <a class="hero-btn hero-btn-secondary" href="../images/media-kit/AIOps-2027-CFP.pdf" target="_blank" rel="noopener noreferrer">Download CFP (PDF)</a>
+        </div>
+      </div>
+      <div class="hero-accent" aria-hidden="true"></div>
+    </header>
+
+    <!-- Quick-Jump Pills -->
+    <nav class="quick-nav" aria-label="Quick navigation">
+      <a href="#dates">Dates</a>
+      <a href="#overview">Overview</a>
+      <a href="#topics">Topics</a>
+      <a href="#submission">Submission</a>
+      <a href="#organizers">Organizers</a>
+    </nav>
+
+    <!-- Corner-Notched Intro Card -->
+    <div class="venue-frame">
+      <div class="venue-frame-inner">
+        <div class="venue-notch"><div class="venue-notch-bar"></div></div>
+        <div class="venue-body">
+          <p><strong>Submissions due:</strong> February 16, 2027 (23:59:59 AoE) · Double-blind review via <a href="https://aiops27.hotcrp.com/" target="_blank" rel="noopener noreferrer">HotCRP</a>.</p>
+          <p>LaTeX template: <a href="../templates/aiops27-template.zip" download>aiops27-template.zip</a> · Official site: <a href="../index.html">cloudintelligenceworkshop.org</a>.</p>
+        </div>
+        <div class="venue-notch"><div class="venue-notch-bar"></div></div>
+      </div>
+    </div>
+
+    <!-- CALL FOR PAPERS -->
+    <div class="medallion-divider" id="cfp">
+      <div class="medallion-circle" aria-hidden="true"></div>
+      <h2 class="medallion-title"><span>Call for Papers</span></h2>
+    </div>
+
+    <section class="subsection" id="dates">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Important Dates</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner">
+          <ul class="wx-list wx-dates">
+								<li>Submissions due: February 16, 2027</li>
+								<li>Notification of acceptance: March 18, 2027</li>
+								<li>Camera-ready deadline: April 8, 2027</li>
+								<li>Workshop: To be announced</li>
+							</ul>
+							<p>All deadlines are 23:59:59 AoE (Anywhere on Earth, UTC-12).</p>
+							<p><a href="https://conf.researchr.org/home/fse-2027" target="_blank" rel="noopener noreferrer">FSE 2027</a> runs July 12–16 in Shenzhen, China.
+							<a href="https://conf.researchr.org/track/fse-2027/fse-2027-workshops" target="_blank" rel="noopener noreferrer">FSE workshops</a> take place July 12 and 13.
+							AIOps is a one-day, in-person workshop; its date has not been announced.
+							There will be no remote participation or presentations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="subsection" id="overview">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Overview</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner">
+          <p>Cloud engineers face two related challenges: using AI to operate large cloud services, and keeping the services that run AI reliable and efficient.
+							These challenges meet when, for example, an on-call engineer relies on a large language model (LLM) to interpret telemetry during an outage.</p>
+							<p>For cloud operations, an assistant can help engineers trace a failure, coordinate an incident response, or suggest a recovery action.
+							The hard question is when to act on that suggestion: what evidence supports the diagnosis, how can the team check that a fix will not spread the failure, and when should a person intervene?
+							Outside of incident response, teams can use workload data to decide when to scale services and which workloads can share machines, reducing both cost and carbon footprint.</p>
+							<p>For AI-powered services, monitoring infrastructure is only part of the task. Engineers also need to evaluate how models and agents behave in production
+							and plan capacity for training, inference, and multi-step agent workflows. A scheduling decision that lowers cost may also increase response time or make a service less reliable.</p>
+							<p>The workshop invites researchers and practitioners to bring early results, project demonstrations, and lessons from operating real systems.
+							Building on editions at AAAI, ICSE, MLSys, and ASPLOS since 2020, we aim to identify problems that teams in academia and industry can investigate together.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="subsection" id="topics">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Topics of Interest</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner">
+          <ul class="wx-list">
+								<li>Resource scheduling and optimization</li>
+								<li>Predictive capacity management</li>
+								<li>Resource allocation and packing</li>
+								<li>AI/cloud observability and anomaly detection</li>
+								<li>Testing and evaluating AI services and agents</li>
+								<li>System configuration management</li>
+								<li>Hardware/software failure prediction</li>
+								<li>LLM-assisted diagnosis and root-cause analysis</li>
+								<li>Incident management</li>
+								<li>Training, inference, and agent efficiency</li>
+								<li>LLM assistants and agents for cloud operations</li>
+								<li>Safe remediation with human oversight</li>
+								<li>Data center management</li>
+								<li>Customer support</li>
+								<li>Security, privacy, and responsible AI</li>
+							</ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="subsection" id="submission">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Submission Instructions</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner">
+          <p>Submit original work that has not been published and is not under review elsewhere.
+							Submissions must be <strong>double blind</strong>, in PDF format, using the
+							<a href="https://www.acm.org/publications/proceedings-template" target="_blank" rel="noopener noreferrer">ACM two-column conference format</a>.
+							Page limits include all content and references.</p>
+							<ul class="wx-list wx-tracks">
+								<li><strong>Technical Papers</strong> – Describing original research contributions, no more than six pages long.</li>
+								<li><strong>Abstracts</strong> – 1-page abstract describing early-stage ideas and results, which will be presented as a lightning talk at the workshop.</li>
+								<li><strong>Project Showcase</strong> – Describing innovative solutions, tools, and deployed systems, no more than two pages long.</li>
+								<li><strong>Dataset Showcase</strong> – Describes relevant datasets which are publicly available and can be used by the research community, no more than two pages long.</li>
+							</ul>
+							<p>This <a href="../templates/aiops27-template.zip" download>archive</a> contains a LaTeX class file that follows the prescribed submission format.
+							The <code>aiops27-template.tex</code> file in the archive has the correct defaults for AIOps 2027 submissions.
+							Specifically, the first two lines should be:</p>
+							<pre>\documentclass[sigconf, 10pt, anonymous, nonacm]{acmart}
+\settopmatter{printfolios=true, printccs=false, printacmref=false}</pre>
+							<p>Please do not modify the <code>acmart.cls</code> file or settings to try to sneak in additional space.</p>
+							<p>Submissions are managed through HotCRP. Submit your paper via the Cloud Intelligence / AIOps 2027 Submission Site:
+							<a href="https://aiops27.hotcrp.com/" target="_blank" rel="noopener noreferrer">https://aiops27.hotcrp.com/</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="subsection" id="review">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Review and Publication</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner">
+          <p>The program committee will peer-review all categories for novelty, technical quality, potential impact, interest, clarity, relevance, and reproducibility.
+							The program co-chairs will select contributions for oral presentation based on the reviews and committee discussion.</p>
+							<p>Accepted contributions will appear only on this workshop website, not in the ACM Digital Library.
+							No ACM article-processing charges apply to technical papers, abstracts, project showcases, or dataset showcases.</p>
+							<p>Under <a href="https://www2.sigsoft.org/policies/pcpolicy/" target="_blank" rel="noopener noreferrer">SIGSOFT policy</a>, organizers and their directly supervised students, postdocs, and employees may not submit.
+							Conflicted committee members, including those from the same organization as an author, will not review or decide on a submission.
+							An alternate chair will handle submissions for which a program chair has a conflict.</p>
+							<p>FSE asks workshop calls to include the following notice: “As a published ACM author, you and your co-authors are subject to all
+							<a href="https://www.acm.org/publications/policies/toc" target="_blank" rel="noopener noreferrer">ACM Publications Policies</a>, including ACM’s new
+							<a href="https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects" target="_blank" rel="noopener noreferrer">Publications Policy on Research Involving Human Participants and Subjects</a>”.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="subsection" id="contact">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Contact</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner">
+          <p>For questions, contact <a href="mailto:qlin@microsoft.com">Qingwei Lin</a>, the workshop’s main contact.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORGANIZERS -->
+    <div class="medallion-divider" id="organizers">
+      <div class="medallion-circle" aria-hidden="true"></div>
+      <h2 class="medallion-title"><span>Organizers</span></h2>
+    </div>
+
+    <section class="subsection">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Steering Committee</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner org-card">
+          <ul class="org-list">
+            <li>Rama Akkiraju <em>NVIDIA</em></li>
+            <li>Ricardo Bianchini <em>Microsoft</em></li>
+            <li>Mike Dahlin <em>Google</em></li>
+            <li>Tamar Eilam <em>IBM</em></li>
+            <li>Ahmed E. Hassan <em>Queen’s University</em></li>
+            <li>Michael R. Lyu <em>The Chinese University of Hong Kong</em></li>
+            <li>Tao Xie <em>Peking University</em></li>
+            <li>Dongmei Zhang <em>Microsoft Research</em></li>
+            <li>Jian Zhang <em>Microsoft</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="subsection">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">General Co-Chairs</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner org-card">
+          <ul class="org-list">
+            <li><a href="mailto:qlin@microsoft.com">Qingwei Lin</a> (main contact) <em>Microsoft Research</em></li>
+            <li><a href="mailto:pengxin@fudan.edu.cn">Xin Peng</a> <em>Fudan University</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="subsection">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Program Co-Chairs</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner org-card">
+          <ul class="org-list">
+            <li>Yingnong Dang <em>Microsoft</em></li>
+            <li>Hongyu Zhang <em>Chongqing University</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="subsection">
+      <div class="sub-header">
+        <svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg>
+        <h3 class="sub-title">Program Committee</h3>
+      </div>
+      <div class="card-outer">
+        <div class="card-inner org-card">
+          <ul class="org-list">
+            <li>Abdul Rasheed Shaik <em>Financial Technology Industry, USA</em></li>
+            <li>Bhavya Lahari Bommireddy <em>Microsoft Corporation</em></li>
+            <li>Christoph Elsner <em>Siemens AG</em></li>
+            <li>Elena Lisova <em>Volvo Construction Equipment</em></li>
+            <li>Gang Fan <em>Huawei Hong Kong Research Center</em></li>
+            <li>Hao-Nan Zhu <em>Amazon Web Services</em></li>
+            <li>Hironori Washizaki <em>Waseda University</em></li>
+            <li>Jinyang Liu <em>ByteDance</em></li>
+            <li>Lingxiao Jiang <em>Singapore Management University</em></li>
+            <li>Minghua Ma <em>Microsoft</em></li>
+            <li>Pei Wang <em>Google</em></li>
+            <li>Shivali Agarwal <em>IBM India</em></li>
+            <li>Xiaodong Gu <em>Shanghai Jiao Tong University</em></li>
+            <li>Xusheng Xiao <em>Arizona State University</em></li>
+            <li>Yanjie Gao <em>Microsoft Research Asia</em></li>
+            <li>Yanlin Wang <em>Sun Yat-sen University</em></li>
+            <li>Yu Kang <em>Huawei</em></li>
+            <li>Yuqi Chen <em>ShanghaiTech University</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Ornamental Divider -->
+    <div class="closing-divider" aria-hidden="true">
+      <div class="closing-lines"><span></span><span></span></div>
+      <div class="closing-ring"><svg class="knot-icon" viewBox="0 0 56 32" width="36" height="21" aria-hidden="true"><circle cx="5.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="50.5" cy="16" r="2.7" fill="none" stroke="currentColor" stroke-width="1.3"/><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(45 28 16)"/><rect x="16" y="9.8" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/><rect x="16" y="17.4" width="24" height="4.8" rx="2.4" transform="rotate(-45 28 16)"/></g></svg></div>
+      <div class="closing-lines"><span></span><span></span></div>
+    </div>
+
+    <footer class="mobile-footer">
+      <div>
+        <a href="https://aiops27.hotcrp.com/" target="_blank" rel="noopener noreferrer">Submission Site (HotCRP)</a>
+        <span class="sep">·</span>
+        <a href="../templates/aiops27-template.zip" download>LaTeX Template</a>
+        <span class="sep">·</span>
+        <a href="../images/media-kit/AIOps-2027-CFP.pdf" target="_blank" rel="noopener noreferrer">CFP (PDF)</a>
+        <span class="sep">·</span>
+        <a href="../index.html">Full Website</a>
+      </div>
+      <div>8th International Workshop on Cloud Intelligence / AIOps (AIOps ’27)</div>
+    </footer>
+
+  </main>
+</body>
+
+</html>
